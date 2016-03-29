@@ -1,5 +1,7 @@
 #Welcome to the DarkExchange wiki!
 
+This is an single page application using Meteor Framework.
+ 
 ####Features 1
 This is a simple application which allow users to buy 
 stocks *listed* on my exchange.
